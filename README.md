@@ -1,21 +1,21 @@
 # warranty-tier-check
 
-> 质保档位速判 —— 一个符合 `SKILL.md` 规范的 Agent 技能包。
+> Warranty Tier Quick Check — an Agent skill package compliant with the `SKILL.md` specification.
 
-输送带投标保固档位初判：报工况，给档位、依据和话术模板。
+Which warranty tier should your conveyor belt bid state? Give the three operating conditions and get a four-tier preliminary verdict with reasoning, clause templates, and a human-confirmation checklist.
 
-## 这个技能做什么
+## What this skill does
 
-输送带投标的保固档位初判工具。你说清工况三要素（物料温度、物料类型、环境条件），本技能按四档框架（通用档/T1/T3/T4）给你「档位初判＋判定依据＋需人工确认项」三段式结论，并附可直接粘进标书的保固条款话术模板。只做初判，不做最终承诺，不替代合同评审。
+Which warranty tier should your conveyor belt bid state? Give the three operating conditions and get a four-tier preliminary verdict with reasoning, clause templates, and a human-confirmation checklist.
 
-## 用法
+## Usage
 
-把本仓库的 `SKILL.md` 作为技能定义导入你的 Agent（WorkBuddy / Claude / 其他支持 SKILL.md 规范的助手），按 SKILL.md 内的说明调用。纯本地运行，无需联网。
+Import this repository's `SKILL.md` into your Agent (WorkBuddy / Claude / any assistant supporting the SKILL.md spec) and use it as described inside. Runs fully locally; no network required.
 
-## 来自
+## About
 
-一人公司自动化工厂（Davy）。同族技能均为免费开源，MIT 许可。
+Built by a one-person automation factory (Davy). All skills in this family are free and open source under the MIT license.
 
 ---
 
-完整能力说明见 [SKILL.md](SKILL.md)。
+See [SKILL.md](SKILL.md) for the full capability description.
